@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Development Project</title>
+</head>
+<body>
+  
+    <header>
+        <div class="container">
+            <h1>My Web Development Project </h1>
+
+            <nav>
+                <ul>
+                    <li><a href="#home">home</a></li>
+                    <li><a href="#articles">articles</a></li>
+                    <li><a href="#sidebar">sidebar</a></li>
+                    <li><a href="#contact">contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+            <section id="home" class="container">
+                <h2>Welcome</h2>
+                <p>
+                    this project demonstrates use of semantic tags such header, main,section,article,aside,footer.
+                </p>
+            </section>
+            <!--div is a non semantic tag which act as a container for other html elements -->
+            <div class="content-wrapper container">
+
+                <section id="articles">
+                    <h2>Latest articles</h2>
+
+                    <article>
+                        <h3>Intro to html</h3>
+                        <p>
+                            HTML stands for HyperText Markup Language. It is used to structure content on the web.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>Why Use Semantic Tags?</h3>
+                        <p>
+                            Semantic tags improve readability, accessibility, and SEO.
+                        </p>
+                    </article>
+                </section>
+                    <!--sidebar-->
+                    <aside id="sidebar">
+                        <h2>Quick Links</h2>
+                        <ul>
+                            <li><a href="#">html tutorial</a></li>
+                            <li><a href="#">css tutorial</a></li>
+                            <li><a href="#">jabascript tutorial</a></li>
+                        </ul>
+                    </aside>
+                   
+            </div>
+
+            <section id="contact" class="container">
+                <h2>Contact</h2>
+                <p>email : atmkbfj@gmail.com</p>
+
+            </section>
+        
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>My development project .All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
